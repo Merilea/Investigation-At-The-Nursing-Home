@@ -370,7 +370,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -478,7 +478,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1153,11 +1153,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -3.673379
+      value: -3.799
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.00250025
+      value: 0.719
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1191,6 +1191,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -4683669308469848369, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 714334a8a49ffce448a8eed969f1b966, type: 2}
+    - target: {fileID: -1461304994638716399, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 714334a8a49ffce448a8eed969f1b966, type: 2}
+    - target: {fileID: -678588488315902003, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 714334a8a49ffce448a8eed969f1b966, type: 2}
     - target: {fileID: 919132149155446097, guid: ddf40a67b11c7fd46bfea771cfa2d795, type: 3}
       propertyPath: m_Name
       value: Magazine stack
@@ -2248,6 +2260,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
       propertyPath: m_Name
       value: dining chair (3)
@@ -2734,7 +2750,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4193,7 +4209,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5266,7 +5282,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5445,6 +5461,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
       propertyPath: m_Name
       value: dining chair
@@ -5502,6 +5522,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
       propertyPath: m_Name
       value: dining chair (5)
@@ -5740,7 +5764,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5923,7 +5947,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6577,7 +6601,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6785,6 +6809,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
+    - target: {fileID: -804731622281664130, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
     - target: {fileID: 919132149155446097, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
       propertyPath: m_Name
       value: hospitalbed (3)
@@ -7588,7 +7620,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7696,7 +7728,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8692,7 +8724,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8875,7 +8907,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10277,6 +10309,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
       propertyPath: m_Name
       value: dining chair (4)
@@ -10365,7 +10401,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -11560,6 +11596,50 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 91.586
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[2]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[4]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[5]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[6]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[7]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[8]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[9]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
+    - target: {fileID: -7511558181221131132, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
+      propertyPath: 'm_Materials.Array.data[10]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: 0e5a34618dcf62c4e86afd951b2e3a96, type: 3}
       propertyPath: m_Name
       value: table
@@ -12533,7 +12613,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12611,6 +12691,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
       propertyPath: m_Name
       value: dining chair (1)
@@ -13403,7 +13487,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -13781,7 +13865,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -14223,6 +14307,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
+    - target: {fileID: -804731622281664130, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
     - target: {fileID: 919132149155446097, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
       propertyPath: m_Name
       value: hospitalbed
@@ -15044,7 +15136,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15556,7 +15648,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15741,7 +15833,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15819,6 +15911,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fdf2c09554268e144ab00586c6d3aa31, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f6cbdc63b767344879a0e6b986ef14, type: 3}
       propertyPath: m_Name
       value: dining chair (2)
@@ -16375,10 +16471,58 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8094696754596962389, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -6637475766465567412, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -6093592463355912122, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -2336681080024169714, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -1461304994638716399, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -888698109340995470, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -804731622281664130, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: -678588488315902003, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
     - target: {fileID: 919132149155446097, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
       propertyPath: m_Name
       value: Wheelchair Lower Poly unwrapped PROPERLY
       objectReference: {fileID: 0}
+    - target: {fileID: 1129496810705857465, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: 1395651230955326094, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: 1746654310787607633, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
+    - target: {fileID: 7162388403107297050, guid: 20fdce6a2b073004eb13cae9ce9a29da, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -16553,6 +16697,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
+    - target: {fileID: -804731622281664130, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
     - target: {fileID: 919132149155446097, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
       propertyPath: m_Name
       value: hospitalbed (1)
@@ -17611,7 +17763,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -18066,6 +18218,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
+    - target: {fileID: -804731622281664130, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe5156d895135fd408eb3706181709b9, type: 2}
     - target: {fileID: 919132149155446097, guid: f046ac6e275c699419de1edd7f01ab8f, type: 3}
       propertyPath: m_Name
       value: hospitalbed (2)
@@ -18324,7 +18484,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -18432,7 +18592,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -18576,7 +18736,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: b2a7e2dce32b61c4a89171bda496db2b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
