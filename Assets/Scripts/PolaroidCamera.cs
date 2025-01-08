@@ -1,0 +1,64 @@
+using System.Collections;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.XR.Interaction.Toolkit;
+using System.Collections.Generic;
+
+public class PolaroidCamera : MonoBehaviour
+{
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    public Camera captureCamera; // Camera to capture the photo
+    public GameObject photoPrefab; // Prefab for the printed photo
+    public Transform photoSlot; // Slot where the photo appears
+    public int photoResolution = 256; // Resolution of the captured photo
+
+    private bool isTakingPhoto = false;
+    void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.JoystickButton5))
+        {
+            Debug.Log("Button pressed");
+            StartCoroutine(TakePhoto());
+        }
+    }
+
+    private IEnumerator TakePhoto()
+    {
+        isTakingPhoto = true;
+
+        // Wait for the end of the frame to ensure everything is rendered
+        yield return new WaitForEndOfFrame();
+
+        // Create a RenderTexture to capture the photo
+        RenderTexture renderTexture = new RenderTexture(photoResolution, photoResolution, 24);
+        captureCamera.targetTexture = renderTexture;
+        Texture2D photoTexture = new Texture2D(photoResolution, photoResolution, TextureFormat.RGB24, false);
+
+        // Render the camera's view to the texture
+        captureCamera.Render();
+
+        // Read the pixels from the RenderTexture into the Texture2D
+        RenderTexture.active = renderTexture;
+        photoTexture.ReadPixels(new Rect(0, 0, photoResolution, photoResolution), 0, 0);
+        photoTexture.Apply();
+
+        // Reset the camera's target texture and clean up
+        captureCamera.targetTexture = null;
+        RenderTexture.active = null;
+        Destroy(renderTexture);
+
+        // Create the photo object
+        GameObject photoObject = Instantiate(photoPrefab, photoSlot.position, photoSlot.rotation);
+        Renderer photoRenderer = photoObject.GetComponent<Renderer>();
+        if (photoRenderer != null)
+        {
+            Material material = new Material(photoRenderer.sharedMaterial);
+            material.mainTexture = photoTexture;
+            photoRenderer.sharedMaterial = material;
+        }
+
+        isTakingPhoto = false;
+
+    }
+}
