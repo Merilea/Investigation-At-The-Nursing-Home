@@ -10325,8 +10325,8 @@ Transform:
   m_GameObject: {fileID: 1007595688}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0307, y: 0.1849, z: -0}
-  m_LocalScale: {x: 0.11134, y: 0.030215, z: 0.05}
+  m_LocalPosition: {x: 0.0307, y: 0.16275, z: 0}
+  m_LocalScale: {x: 0.11134, y: 0.07445047, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1213574489}
@@ -12637,7 +12637,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   eraserTip: {fileID: 1007595689}
-  eraserSize: 10
+  eraserSize: 20
 --- !u!114 &1213574491
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14665,8 +14665,8 @@ Transform:
   m_GameObject: {fileID: 1429286555}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0307, y: 0.0791, z: -0}
-  m_LocalScale: {x: 0.11134, y: 0.18129002, z: 0.05}
+  m_LocalPosition: {x: 0.0307, y: 0.05682, z: -0}
+  m_LocalScale: {x: 0.11134, y: 0.13665329, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1213574489}
