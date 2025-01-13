@@ -224,8 +224,7 @@ MonoBehaviour:
   photoPrefab: {fileID: 2167659476631936686, guid: eb09901e4bb998d489dcc898873cfd8f, type: 3}
   photoSlot: {fileID: 2756380263493430646}
   photoResolution: 256
-  rightHand: {fileID: 0}
-  button: 0
+  TakePic: {fileID: -1886620794024037509, guid: c348712bda248c246b8c49b3db54643f, type: 3}
 --- !u!1 &5173113448468419164
 GameObject:
   m_ObjectHideFlags: 0
@@ -285,7 +284,7 @@ Transform:
   m_GameObject: {fileID: 6585706188203281281}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0.413}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

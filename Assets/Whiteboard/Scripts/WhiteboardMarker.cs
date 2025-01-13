@@ -12,8 +12,8 @@ public class WhiteboardMarker : MonoBehaviour
     [SerializeField] private int penSize = 5;
 
     private Renderer _renderer;
-    private Color[] colors;
-    private float tipHeight;
+    public Color[] colors;
+    public float tipHeight;
 
     private RaycastHit touch;
     private Whiteboard _whiteboard;
@@ -38,6 +38,7 @@ public class WhiteboardMarker : MonoBehaviour
 
     private void Mark()
     {
+
         if (Physics.Raycast(tip.position, transform.up, out touch, tipHeight))
         {
             if (touch.transform.CompareTag("Whiteboard"))

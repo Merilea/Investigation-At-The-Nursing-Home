@@ -13,14 +13,19 @@ public class PolaroidCamera : MonoBehaviour
     public Transform photoSlot; // Slot where the photo appears
     public int photoResolution = 256; // Resolution of the captured photo
 
+    public InputActionReference TakePic;
+
+
     private bool isTakingPhoto = false;
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.JoystickButton5))
-        {
-            Debug.Log("Button pressed");
-            StartCoroutine(TakePhoto());
-        }
+
+        TakePic.action.started += ButtonPressed;
+    }
+
+    void ButtonPressed(InputAction.CallbackContext context)
+    {
+        StartCoroutine(TakePhoto());
     }
 
     private IEnumerator TakePhoto()
@@ -57,8 +62,6 @@ public class PolaroidCamera : MonoBehaviour
             material.mainTexture = photoTexture;
             photoRenderer.sharedMaterial = material;
         }
-
         isTakingPhoto = false;
-
     }
 }
