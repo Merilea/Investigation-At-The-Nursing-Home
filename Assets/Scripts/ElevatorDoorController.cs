@@ -1,23 +1,31 @@
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit; // Import XR Interaction Toolkit
 
-public class ElevatorDoorController : MonoBehaviour
+public class MenuController : MonoBehaviour
 {
     public SkinnedMeshRenderer leftDoor; // Assign the left door
     public SkinnedMeshRenderer rightDoor; // Assign the right door
     public float openSpeed = 1f; // Speed to open doors
-    public UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable cubeInteractable; // Assign the cube interactable in the Inspector
+
+    public UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable button1Interactable; // Assign the first button (door)
+    public UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable button2Interactable; // Assign the second button (settings)
+    public UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable button3Interactable; // Assign the third button (quit)
+
+    public GameObject settingsMenuCanvas; // Assign the settings menu Canvas in the Inspector
 
     private bool opening = false;
 
     void Start()
     {
-        // Subscribe to the select event on the interactable cube
-        cubeInteractable.selectEntered.AddListener(OnCubePressed);
+        // Subscribe to the select events for all buttons
+        button1Interactable.selectEntered.AddListener(OnButton1Pressed);
+        button2Interactable.selectEntered.AddListener(OnButton2Pressed);
+        button3Interactable.selectEntered.AddListener(OnButton3Pressed);
     }
 
     void Update()
     {
+        // Handle door opening logic
         if (opening)
         {
             float currentWeight = Mathf.Lerp(leftDoor.GetBlendShapeWeight(0), 100f, Time.deltaTime * openSpeed);
@@ -29,19 +37,51 @@ public class ElevatorDoorController : MonoBehaviour
         }
     }
 
-    private void OnCubePressed(SelectEnterEventArgs args)
+    // Button 1: Open the doors
+    private void OnButton1Pressed(SelectEnterEventArgs args)
     {
-        OpenDoors(); // Trigger door opening when the cube is "pressed" or selected
+        OpenDoors();
     }
 
+    // Button 2: Toggle the settings menu
+    private void OnButton2Pressed(SelectEnterEventArgs args)
+    {
+        ToggleSettingsMenu();
+    }
+
+    // Button 3: Quit the game
+    private void OnButton3Pressed(SelectEnterEventArgs args)
+    {
+        QuitGame();
+    }
+
+    // Method to open the doors
     public void OpenDoors()
     {
         opening = true;
     }
 
-    private void OnDestroy()
+    // Method to toggle the settings menu visibility
+    public void ToggleSettingsMenu()
     {
-        // Unsubscribe to avoid memory leaks
-        cubeInteractable.selectEntered.RemoveListener(OnCubePressed);
+        if (settingsMenuCanvas != null)
+        {
+            settingsMenuCanvas.SetActive(!settingsMenuCanvas.activeSelf);
+        }
+    }
+
+    // Method to quit the game
+    public void QuitGame()
+    {
+        Debug.Log("Quit Game"); // Logs for testing in the editor
+        Application.Quit();
+    }
+
+    void OnDestroy()
+    {
+        // Unsubscribe from the select events to avoid memory leaks
+        button1Interactable.selectEntered.RemoveListener(OnButton1Pressed);
+        button2Interactable.selectEntered.RemoveListener(OnButton2Pressed);
+        button3Interactable.selectEntered.RemoveListener(OnButton3Pressed);
     }
 }
