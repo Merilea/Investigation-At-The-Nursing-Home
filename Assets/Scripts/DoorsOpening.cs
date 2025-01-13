@@ -4,6 +4,8 @@ public class DoorsOpening : MonoBehaviour
 {
 
     [SerializeField] private Animator animator;
+    [SerializeField] private GameObject door;
+    private bool isBoolIdkHelpPlz = false;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -21,7 +23,8 @@ public class DoorsOpening : MonoBehaviour
     {
         if (other.gameObject.name == "key_card")
         {
-            animator.SetBool("IsOpen", true);
+            animator.SetBool("isOpen", true);
+            door.GetComponent<BoxCollider>().isTrigger = true;
         }
     }
 }
