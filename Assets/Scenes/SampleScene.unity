@@ -11940,6 +11940,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   tip: {fileID: 516623246}
   penSize: 25
+  colors: []
+  tipHeight: 0
 --- !u!114 &1159238128
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -22758,6 +22760,10 @@ PrefabInstance:
       propertyPath: 'm_ActionAssets.Array.data[1]'
       value: 
       objectReference: {fileID: -944628639613478452, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+    - target: {fileID: 5518899284880179293, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
+      propertyPath: m_DefaultParameters.m_ApertureSize
+      value: 0.978
+      objectReference: {fileID: 0}
     - target: {fileID: 7434851320941268098, guid: 77e7c27b2c5525e4aa8cc9f99d654486, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
