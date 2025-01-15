@@ -14,7 +14,7 @@ public class PolaroidCamera : MonoBehaviour
     public int photoResolution = 256; // Resolution of the captured photo
 
     public InputActionReference TakePic;
-
+    public bool CanTakePic = false; 
 
     private bool isTakingPhoto = false;
     void Update()
@@ -25,7 +25,10 @@ public class PolaroidCamera : MonoBehaviour
 
     void ButtonPressed(InputAction.CallbackContext context)
     {
-        StartCoroutine(TakePhoto());
+        if (CanTakePic)
+        {
+            StartCoroutine(TakePhoto());
+        }
     }
 
     private IEnumerator TakePhoto()

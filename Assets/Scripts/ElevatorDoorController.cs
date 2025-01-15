@@ -5,6 +5,8 @@ public class MenuController : MonoBehaviour
 {
     public SkinnedMeshRenderer leftDoor; // Assign the left door
     public SkinnedMeshRenderer rightDoor; // Assign the right door
+    public Collider leftDoorCollider; // Assign the collider for the left door
+    public Collider rightDoorCollider; // Assign the collider for the right door
     public float openSpeed = 1f; // Speed to open doors
 
     public UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable button1Interactable; // Assign the first button (door)
@@ -31,6 +33,7 @@ public class MenuController : MonoBehaviour
             float currentWeight = Mathf.Lerp(leftDoor.GetBlendShapeWeight(0), 100f, Time.deltaTime * openSpeed);
             leftDoor.SetBlendShapeWeight(0, currentWeight);
             rightDoor.SetBlendShapeWeight(0, currentWeight);
+            
 
             if (currentWeight >= 99.9f) // Doors fully opened
                 opening = false;
@@ -59,7 +62,16 @@ public class MenuController : MonoBehaviour
     public void OpenDoors()
     {
         opening = true;
+        DisableDoorCollisions();
     }
+
+    //disable door colliders
+    private void DisableDoorCollisions()
+    {
+        if (leftDoorCollider != null) leftDoorCollider.enabled = false;
+        if (rightDoorCollider != null) rightDoorCollider.enabled = false;
+    }
+
 
     // Method to toggle the settings menu visibility
     public void ToggleSettingsMenu()
