@@ -82,9 +82,16 @@ public class CheckForItem : MonoBehaviour
                 if (itemID >= 0 && itemID < xrCanvasPrefabs.Length)
                 {
                     // Get the position near the Tech object (you can adjust this offset)
-                    Vector3 spawnPosition = currentTechObject.transform.position + new Vector3(-1, 0, 0); // Offset as needed
+                    Vector3 spawnPosition = currentTechObject.transform.position + new Vector3(0, 0.4f, 0); // Offset as needed
 
                     spawnedCanvas = Instantiate(xrCanvasPrefabs[itemID], spawnPosition, Quaternion.identity);
+                    Transform playerTransform = Camera.main.transform; // Get the main camera's transform (assumes the camera represents the player)
+                    if (playerTransform != null)
+                    {
+                        Vector3 directionToPlayer = (playerTransform.position - spawnedCanvas.transform.position).normalized;
+                        Quaternion lookRotation = Quaternion.LookRotation(directionToPlayer);
+                        spawnedCanvas.transform.rotation = lookRotation * Quaternion.Euler(0, 180, 0);
+                    }
                     isCanvasSpawned = true;
                     Debug.Log($"XR Canvas spawned near Tech object with ItemID {itemID}.");
                 }
