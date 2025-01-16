@@ -82,7 +82,7 @@ public class CheckForItem : MonoBehaviour
                 if (itemID >= 0 && itemID < xrCanvasPrefabs.Length)
                 {
                     // Get the position near the Tech object (you can adjust this offset)
-                    Vector3 spawnPosition = currentTechObject.transform.position + new Vector3(1, 0, 0); // Offset as needed
+                    Vector3 spawnPosition = currentTechObject.transform.position + new Vector3(-1, 0, 0); // Offset as needed
 
                     spawnedCanvas = Instantiate(xrCanvasPrefabs[itemID], spawnPosition, Quaternion.identity);
                     isCanvasSpawned = true;

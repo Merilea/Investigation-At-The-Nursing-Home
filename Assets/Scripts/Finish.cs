@@ -8,15 +8,18 @@ public class Finish : MonoBehaviour
 
     private bool InsideTrigger = false;
 
+    public GameObject winParticlePrefab; // Add a reference to the particle prefab
+    public Transform particleSpawnPoint; // Optional: Specify where the particle should spawn
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void OnTriggerEnter(Collider other)
     {
 
-        if (other.gameObject.tag == "Tech")
+        if (other.gameObject.tag == "Suspect")
         {
 
             currentTechObject = other.gameObject;
-            Debug.Log("Tech object entered trigger.");
+            Debug.Log("Suspect object entered trigger.");
             InsideTrigger = true;
 
         }
@@ -24,10 +27,10 @@ public class Finish : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        if (other.gameObject.tag == "Tech")
+        if (other.gameObject.tag == "Suspect")
         {
             currentTechObject = null;
-            Debug.Log("Tech object exited trigger.");
+            Debug.Log("Suspect object exited trigger.");
             InsideTrigger = false;
         }
     }
@@ -51,10 +54,16 @@ public class Finish : MonoBehaviour
                 if (itemID == 2)
                 {
                     Debug.Log("You Won");
+                    // Spawn the particle effect
+                    if (winParticlePrefab != null)
+                    {
+                        Vector3 spawnPosition = particleSpawnPoint != null ? particleSpawnPoint.position : currentTechObject.transform.position;
+                        Instantiate(winParticlePrefab, spawnPosition, Quaternion.identity);
+                    }
                 }
                 else
                 {
-                    Debug.Log("Ýou lost you idiot!");
+                    Debug.Log("You lost you idiot!");
                 }
             }
         }
