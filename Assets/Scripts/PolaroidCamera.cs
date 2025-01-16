@@ -90,26 +90,11 @@ public class PolaroidCamera : MonoBehaviour
     }
     private IEnumerator FlashRoutine()
     {
-        float halfDuration = flashDuration / 2f;
-
-        // Fade in
-        for (float t = 0; t < halfDuration; t += Time.deltaTime)
-        {
-            flashLight.intensity = Mathf.Lerp(0, flashIntensity, t / halfDuration);
-            yield return null;
-        }
-
-        // Ensure the light reaches full intensity
+        yield return new WaitForSeconds(0.01f);
         flashLight.intensity = flashIntensity;
 
-        // Fade out
-        for (float t = 0; t < halfDuration; t += Time.deltaTime)
-        {
-            flashLight.intensity = Mathf.Lerp(flashIntensity, 0, t / halfDuration);
-            yield return null;
-        }
+        yield return new WaitForSeconds(0.1f);
 
-        // Ensure the light is completely off
         flashLight.intensity = 0;
 
     }
