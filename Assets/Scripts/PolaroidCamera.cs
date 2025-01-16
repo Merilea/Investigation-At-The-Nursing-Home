@@ -3,6 +3,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR.Interaction.Toolkit;
 using System.Collections.Generic;
+using UnityEngine.XR.Interaction.Toolkit.Interactors;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class PolaroidCamera : MonoBehaviour
 {
@@ -14,7 +16,8 @@ public class PolaroidCamera : MonoBehaviour
     public int photoResolution = 256; // Resolution of the captured photo
 
     public InputActionReference TakePic;
-    public bool CanTakePic = false; 
+    public bool CanTakePic = false;
+    public XRSocketInteractor snapSocket;
 
     private bool isTakingPhoto = false;
     void Update()
@@ -65,6 +68,19 @@ public class PolaroidCamera : MonoBehaviour
             material.mainTexture = photoTexture;
             photoRenderer.sharedMaterial = material;
         }
+        // If the photoSocket is assigned, place the photo into it
+        if (snapSocket != null)
+        {
+            XRGrabInteractable grabInteractable = photoObject.GetComponent<XRGrabInteractable>();
+            if (grabInteractable == null)
+            {
+                grabInteractable = photoObject.AddComponent<XRGrabInteractable>();
+            }
+
+            // Start interaction using the updated API
+            snapSocket.StartManualInteraction(grabInteractable as IXRSelectInteractable);
+        }
+
         isTakingPhoto = false;
     }
 }
