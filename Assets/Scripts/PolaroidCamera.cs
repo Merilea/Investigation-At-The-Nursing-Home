@@ -19,6 +19,10 @@ public class PolaroidCamera : MonoBehaviour
     public bool CanTakePic = false;
     public XRSocketInteractor snapSocket;
 
+    public Light flashLight; // The Point Light used for the flash
+    public float flashIntensity = 10f; // The maximum intensity of the flash
+    public float flashDuration = 0.2f; // Total duration of the flash effect
+
     private bool isTakingPhoto = false;
     void Update()
     {
@@ -37,6 +41,7 @@ public class PolaroidCamera : MonoBehaviour
     private IEnumerator TakePhoto()
     {
         isTakingPhoto = true;
+        StartCoroutine(FlashRoutine());
 
         // Wait for the end of the frame to ensure everything is rendered
         yield return new WaitForEndOfFrame();
@@ -82,5 +87,30 @@ public class PolaroidCamera : MonoBehaviour
         }
 
         isTakingPhoto = false;
+    }
+    private IEnumerator FlashRoutine()
+    {
+        float halfDuration = flashDuration / 2f;
+
+        // Fade in
+        for (float t = 0; t < halfDuration; t += Time.deltaTime)
+        {
+            flashLight.intensity = Mathf.Lerp(0, flashIntensity, t / halfDuration);
+            yield return null;
+        }
+
+        // Ensure the light reaches full intensity
+        flashLight.intensity = flashIntensity;
+
+        // Fade out
+        for (float t = 0; t < halfDuration; t += Time.deltaTime)
+        {
+            flashLight.intensity = Mathf.Lerp(flashIntensity, 0, t / halfDuration);
+            yield return null;
+        }
+
+        // Ensure the light is completely off
+        flashLight.intensity = 0;
+
     }
 }
