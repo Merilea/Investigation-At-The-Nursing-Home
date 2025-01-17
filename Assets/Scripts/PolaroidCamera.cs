@@ -3,6 +3,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.XR.Interaction.Toolkit;
 using System.Collections.Generic;
+using UnityEngine.XR.Interaction.Toolkit.Interactors;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class PolaroidCamera : MonoBehaviour
 {
@@ -14,7 +16,12 @@ public class PolaroidCamera : MonoBehaviour
     public int photoResolution = 256; // Resolution of the captured photo
 
     public InputActionReference TakePic;
-    public bool CanTakePic = false; 
+    public bool CanTakePic = false;
+    public XRSocketInteractor snapSocket;
+
+    public Light flashLight; // The Point Light used for the flash
+    public float flashIntensity = 10f; // The maximum intensity of the flash
+    public float flashDuration = 0.2f; // Total duration of the flash effect
 
     private bool isTakingPhoto = false;
     void Update()
@@ -34,6 +41,7 @@ public class PolaroidCamera : MonoBehaviour
     private IEnumerator TakePhoto()
     {
         isTakingPhoto = true;
+        StartCoroutine(FlashRoutine());
 
         // Wait for the end of the frame to ensure everything is rendered
         yield return new WaitForEndOfFrame();
@@ -65,6 +73,29 @@ public class PolaroidCamera : MonoBehaviour
             material.mainTexture = photoTexture;
             photoRenderer.sharedMaterial = material;
         }
+        // If the photoSocket is assigned, place the photo into it
+        if (snapSocket != null)
+        {
+            XRGrabInteractable grabInteractable = photoObject.GetComponent<XRGrabInteractable>();
+            if (grabInteractable == null)
+            {
+                grabInteractable = photoObject.AddComponent<XRGrabInteractable>();
+            }
+
+            // Start interaction using the updated API
+            snapSocket.StartManualInteraction(grabInteractable as IXRSelectInteractable);
+        }
+
         isTakingPhoto = false;
+    }
+    private IEnumerator FlashRoutine()
+    {
+        yield return new WaitForSeconds(0.01f);
+        flashLight.intensity = flashIntensity;
+
+        yield return new WaitForSeconds(0.1f);
+
+        flashLight.intensity = 0;
+
     }
 }
