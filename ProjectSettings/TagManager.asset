@@ -9,6 +9,7 @@ TagManager:
   - Camera
   - Tech
   - Suspect
+  - Glasses
   layers:
   - Default
   - TransparentFX
