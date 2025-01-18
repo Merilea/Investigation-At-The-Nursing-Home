@@ -33,7 +33,6 @@ public class MenuController : MonoBehaviour
             float currentWeight = Mathf.Lerp(leftDoor.GetBlendShapeWeight(0), 100f, Time.deltaTime * openSpeed);
             leftDoor.SetBlendShapeWeight(0, currentWeight);
             rightDoor.SetBlendShapeWeight(0, currentWeight);
-            
 
             if (currentWeight >= 99.9f) // Doors fully opened
                 opening = false;
