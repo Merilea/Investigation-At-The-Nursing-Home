@@ -252,9 +252,9 @@ namespace HighlightPlus {
         [Tooltip("Ignore highlighting on this object.")]
         public bool ignore;
 
-        [SerializeField]
-        bool _highlighted;
+        public bool _highlighted;
 
+        [SerializeField]
         public bool highlighted { get { return _highlighted; } set { SetHighlighted(value); } }
 
         public float fadeInDuration;
