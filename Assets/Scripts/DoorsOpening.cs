@@ -21,6 +21,7 @@ public class DoorsOpening : MonoBehaviour
 
     public void OnTriggerEnter(Collider other)
     {
+        Debug.Log("Working " + other.gameObject.name);
         if (other.gameObject.name == "key_card")
         {
             animator.SetBool("isOpen", true);
