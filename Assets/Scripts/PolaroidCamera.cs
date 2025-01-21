@@ -8,6 +8,8 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class PolaroidCamera : MonoBehaviour
 {
+
+    public AudioSource Camera;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     public Camera captureCamera; // Camera to capture the photo
@@ -40,6 +42,7 @@ public class PolaroidCamera : MonoBehaviour
 
     private IEnumerator TakePhoto()
     {
+        Camera.Play();
         isTakingPhoto = true;
         StartCoroutine(FlashRoutine());
 
